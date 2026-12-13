@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-12 17:00">
+<yml_catalog date="2026-12-13 09:00">
   <shop>
     <name>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</name>
     <company>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</company>
@@ -15722,7 +15722,7 @@
     <vendorCode>6005025</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>829</quantity_in_stock>
+    <quantity_in_stock>828</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Длина" unit="">25</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
@@ -42560,7 +42560,7 @@
     <vendorCode>1002-05</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>41</quantity_in_stock>
     <param name="Вес" unit="кг">40</param>
     <param name="Высота" unit="см">170</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -50475,7 +50475,7 @@
     <vendorCode>EF-1818-2</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <param name="Цвет">Оранжевый</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -69362,7 +69362,7 @@
     <vendorCode>EF-2017-С</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <param name="Цвет">Синий</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -150202,7 +150202,7 @@
     <vendorCode>500041</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>257</quantity_in_stock>
+    <quantity_in_stock>255</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -153337,6 +153337,7 @@
     <vendorCode>00003288</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
+    <param name="Цвет">Зелёный</param>
   </offer>
   <offer id="3313281806" available="false">
     <url>https://proekt24.com/p3313281806-myach-massazhnyj-easyfit.html</url>
@@ -153349,6 +153350,36 @@
     <name>Мяч массажный EasyFit каучук 6.5 см синий</name>
     <vendor>EasyFit</vendor>
     <vendorCode>00003291</vendorCode>
+    <sales_notes>предоплата</sales_notes>
+    <quantity_in_stock />
+    <param name="Цвет">Синий</param>
+  </offer>
+  <offer id="3313281807" available="false">
+    <url>https://proekt24.com/p3313281807-myach-massazhnyj-easyfit.html</url>
+    <price>240</price>
+    <price_old>286</price_old>
+    <currencyId>UAH</currencyId>
+    <categoryId>155281610</categoryId>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мяч массажный EasyFit каучук 6.5 см черный</name>
+    <vendor>EasyFit</vendor>
+    <vendorCode>00003290</vendorCode>
+    <sales_notes>предоплата</sales_notes>
+    <quantity_in_stock />
+    <param name="Цвет">Черный</param>
+  </offer>
+  <offer id="3313281808" available="false">
+    <url>https://proekt24.com/p3313281808-myach-massazhnyj-easyfit.html</url>
+    <price>240</price>
+    <price_old>286</price_old>
+    <currencyId>UAH</currencyId>
+    <categoryId>155281610</categoryId>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Мяч массажный EasyFit каучук 6.5 см оранжевый</name>
+    <vendor>EasyFit</vendor>
+    <vendorCode>00003289</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
   </offer>
