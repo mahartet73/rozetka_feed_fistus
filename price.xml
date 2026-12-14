@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-14 09:00">
+<yml_catalog date="2026-12-14 17:00">
   <shop>
     <name>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</name>
     <company>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</company>
@@ -1330,7 +1330,7 @@
     <vendorCode>1002-04</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Вес" unit="кг">16</param>
     <param name="Высота" unit="см">80</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -1725,7 +1725,7 @@
     <vendorCode>32130</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3270</quantity_in_stock>
+    <quantity_in_stock>3268</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Толщина" unit="мм">30</param>
     <param name="Цвет" unit="">Белый</param>
@@ -1745,7 +1745,7 @@
     <vendorCode>32140</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>860</quantity_in_stock>
+    <quantity_in_stock>889</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Толщина" unit="мм">40</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -2136,7 +2136,7 @@
     <vendorCode>233453</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>640</quantity_in_stock>
+    <quantity_in_stock>632</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал" unit="">Резинка</param>
     <param name="Ширина, мм" unit="">30</param>
@@ -3498,7 +3498,7 @@
     <vendorCode>654327</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>321</quantity_in_stock>
+    <quantity_in_stock>320</quantity_in_stock>
     <param name="Длина" unit="см">36</param>
     <param name="Количество слоев">Однослойные</param>
     <param name="Материал">Пенополиэтилен</param>
@@ -3530,7 +3530,7 @@
     <vendorCode>35015</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>893</quantity_in_stock>
+    <quantity_in_stock>892</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Экологичный материал">Да</param>
     <param name="Эластичность материала">Да</param>
@@ -3611,7 +3611,7 @@
     <vendorCode>500091</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2831</quantity_in_stock>
+    <quantity_in_stock>2819</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Эластичность материала">Да</param>
     <param name="Цвет">Черный</param>
@@ -3827,7 +3827,7 @@
     <vendorCode>500092</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>175</quantity_in_stock>
+    <quantity_in_stock>155</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -4066,9 +4066,14 @@
     <vendorCode>500093</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1131</quantity_in_stock>
+    <quantity_in_stock>1111</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Цвет">Черный</param>
+    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
+    <param name="Эластичность материала">Да</param>
     <param name="Вид натурального каучука" unit="">Синтетический каучук</param>
     <param name="Вид синтетического каучука" unit="">Вспененный</param>
     <param name="Длина рулона, п.м." unit="">20</param>
@@ -4080,11 +4085,6 @@
     <param name="Толщина" unit="">9</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
     <param name="Плотность" unit="">55</param>
-    <param name="Назначение материала" unit="">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Эластичность материала" unit="">Да</param>
-    <param name="Область применения" unit="">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Цвет" unit="">Черный</param>
-    <param name="Степень жесткости" unit="">Мягкий</param>
   </offer>
   <offer id="126648462" available="true">
     <url>https://proekt24.com/p126648462-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -4239,26 +4239,26 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>303</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Форма поставки материала">Рулон</param>
-    <param name="Ширина" unit="мм">1000</param>
     <param name="Материал изоляции">Вспененный каучук</param>
+    <param name="Форма поставки материала">Рулон</param>
     <param name="Вид основного сырья">Неорганическое</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">30</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
-    <param name="Минимальная рабочая температура" unit="">-100</param>
-    <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">6</param>
-    <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Плотность" unit="кг/м3">55</param>
+    <param name="Максимальная рабочая температура" unit="град.">120</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Ширина" unit="мм">1000</param>
     <param name="Назначение материала" unit="">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
     <param name="Область применения" unit="">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
     <param name="Цвет" unit="">Черный</param>
     <param name="Степень жесткости" unit="">Мягкий</param>
+    <param name="Минимальная рабочая температура" unit="">-100</param>
+    <param name="Толщина" unit="">6</param>
+    <param name="Срок службы" unit="">25</param>
+    <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">30</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="131614769" available="true">
     <url>https://proekt24.com/p131614769-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -4276,23 +4276,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>215</quantity_in_stock>
+    <param name="Плотность" unit="кг/м3">55</param>
+    <param name="Максимальная рабочая температура" unit="град.">120</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">20</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
-    <param name="Минимальная рабочая температура" unit="">-100</param>
-    <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">9</param>
-    <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
     <param name="Назначение материала" unit="">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
     <param name="Область применения" unit="">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
     <param name="Цвет" unit="">Черный</param>
     <param name="Степень жесткости" unit="">Мягкий</param>
+    <param name="Минимальная рабочая температура" unit="">-100</param>
+    <param name="Толщина" unit="">9</param>
+    <param name="Срок службы" unit="">25</param>
+    <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="131634549" available="true">
     <url>https://proekt24.com/p131634549-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -4310,23 +4310,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>183</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">13</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">13</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="131638890" available="true">
     <url>https://proekt24.com/p131638890-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -4344,23 +4344,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>77</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Толщина" unit="мм">19</param>
     <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Степень жесткости">Мягкий</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">10</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">19</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">10</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="131653950" available="true">
     <url>https://proekt24.com/p131653950-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -4378,24 +4378,24 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>73</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">8</param>
+    <param name="Толщина" unit="мм">25</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">25</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">8</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="131660307" available="false">
     <url>https://proekt24.com/p131660307-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -4413,24 +4413,24 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">32</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">6</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">32</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">6</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="135844091" available="false">
     <url>https://proekt24.com/p135844091-opalubka-kolonn-225.html</url>
@@ -5455,7 +5455,7 @@
     <param name="Форма поставки материала">Полая труба</param>
     <param name="Плотность" unit="кг/м3">19</param>
   </offer>
-  <offer id="174073672" available="true">
+  <offer id="174073672" available="false">
     <url>https://proekt24.com/p174073672-izolyatsiya-trub-529.html</url>
     <price>28</price>
     <price_old>34</price_old>
@@ -5472,7 +5472,7 @@
     <vendorCode>ВП52/9</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>200</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г4 (сильногорючий)</param>
     <param name="Длина" unit="м">2</param>
@@ -15049,7 +15049,7 @@
     <vendorCode>20110</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>116</quantity_in_stock>
+    <quantity_in_stock>112</quantity_in_stock>
     <param name="Длина рулона" unit="м">50</param>
     <param name="Цвет">Серый</param>
     <param name="Максимальная температура эксплуатации" unit="град.">80</param>
@@ -15722,7 +15722,7 @@
     <vendorCode>6005025</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>829</quantity_in_stock>
+    <quantity_in_stock>828</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Длина" unit="">25</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
@@ -15849,7 +15849,7 @@
     <vendorCode>63325</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>75</quantity_in_stock>
+    <quantity_in_stock>67</quantity_in_stock>
     <param name="Верхние покрытие">Полиэстер</param>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Черный</param>
@@ -16020,7 +16020,7 @@
     <vendorCode>63331</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>125</quantity_in_stock>
+    <quantity_in_stock>122</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Синий</param>
     <param name="Максимальная рабочая температура" unit="град.">70</param>
@@ -16414,7 +16414,7 @@
     <vendorCode>63320</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>85</quantity_in_stock>
+    <quantity_in_stock>84</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Синий</param>
     <param name="Максимальная рабочая температура" unit="град.">80</param>
@@ -16981,7 +16981,7 @@
     <vendorCode>63324</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Черный</param>
     <param name="Максимальная рабочая температура" unit="град.">70</param>
@@ -17015,7 +17015,7 @@
     <vendorCode>63327</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>117</quantity_in_stock>
+    <quantity_in_stock>114</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Черный</param>
     <param name="Максимальная рабочая температура" unit="град.">70</param>
@@ -18196,7 +18196,7 @@
     <vendorCode>37515</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>85</quantity_in_stock>
+    <quantity_in_stock>84</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Экологичный материал">Да</param>
     <param name="Эластичность материала">Да</param>
@@ -18235,7 +18235,7 @@
     <vendorCode>310015</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>160</quantity_in_stock>
+    <quantity_in_stock>159</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Экологичный материал">Да</param>
     <param name="Эластичность материала">Да</param>
@@ -18364,7 +18364,7 @@
     <vendorCode>889015</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>676</quantity_in_stock>
+    <quantity_in_stock>662</quantity_in_stock>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
     <param name="Совместимость с моделью">Fusion|6|XC90|Tucson|Scorpio|C5|Sonata|Camry|Avensis|Almera|Mondeo|Yaris|C2|Renault Megane|A4|206|Focus|Ceed|Colt|Chrysler|Fiesta|Tiguan|Accord|A6|Lupo|Lancer|C4|Sebring|Primera|Jazz|Getz|Nissan Maxima|Caliber|Q5|Matiz|Santa Fe|Q7|Passat|Civic|Dodge|RAV4|Peugeot 206</param>
     <param name="Длина рулона, п.м." unit="">20</param>
@@ -18409,7 +18409,7 @@
     <vendorCode>889016</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>232</quantity_in_stock>
+    <quantity_in_stock>204</quantity_in_stock>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
     <param name="Совместимость с моделью">206|Mondeo|Lupo|Sonata|Sebring|Q5|Focus|RAV4|Primera|Getz|Camry|Caliber|C4|Jazz|Fiesta|Dodge|Matiz|Chrysler|Fusion|Nissan Maxima|A4|Renault Megane|Colt|Santa Fe|Tucson|Tiguan|Almera|Scorpio|6|Yaris|Avensis|Civic|Accord|A6|Passat|C2|C5|Q7|XC90|Ceed|Lancer|Peugeot 206</param>
     <param name="Длина рулона, п.м." unit="">20</param>
@@ -18474,7 +18474,7 @@
     <vendorCode>04455</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>101</quantity_in_stock>
     <param name="Длина" unit="м">50</param>
     <param name="Цвет">Белый</param>
     <param name="Назначение материала">Для стен</param>
@@ -22353,7 +22353,7 @@
     <vendorCode>889027</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>527</quantity_in_stock>
+    <quantity_in_stock>519</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Белый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -22440,7 +22440,7 @@
     <param name="Тип использования" unit="">Универсальный</param>
     <param name="Толщина" unit="">10</param>
   </offer>
-  <offer id="324601205" available="true">
+  <offer id="324601205" available="false">
     <url>https://proekt24.com/p324601205-zhgut-uplotnitelnyj-1000.html</url>
     <price>3087</price>
     <price_old>3675</price_old>
@@ -22453,7 +22453,7 @@
     <vendorCode>3211210</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Длина, п.м." unit="">1000</param>
     <param name="Цвет" unit="">Белый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -24381,7 +24381,7 @@
     <vendorCode>20108</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>188</quantity_in_stock>
+    <quantity_in_stock>178</quantity_in_stock>
     <param name="Армированный скотч">Нет</param>
     <param name="Длина" unit="м">50</param>
     <param name="Максимальная рабочая температура" unit="град.">90</param>
@@ -25108,7 +25108,7 @@
     <vendorCode>500032</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>387</quantity_in_stock>
+    <quantity_in_stock>378</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -31748,7 +31748,7 @@
     <vendorCode>62313</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>31</quantity_in_stock>
+    <quantity_in_stock>30</quantity_in_stock>
     <param name="Длина" unit="м">20</param>
     <param name="Максимальная рабочая температура" unit="град.">150</param>
     <param name="Минимальная рабочая температура" unit="град.">-40</param>
@@ -35610,7 +35610,7 @@
     <vendorCode>EF-AWTS-200</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <param name="Вес" unit="кг">2</param>
     <param name="Цвет">Серый</param>
     <param name="Количество утяжелителей">2</param>
@@ -35676,7 +35676,7 @@
     <vendorCode>EF-AWTS-500</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <param name="Вес" unit="кг">5</param>
     <param name="Цвет">Серый</param>
     <param name="Количество утяжелителей">2</param>
@@ -36652,7 +36652,7 @@
     <vendorCode>62713</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>70</quantity_in_stock>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Назначение материала">Для балконов|Для стен|Для кровли|Для фасадов</param>
     <param name="Форма поставляемого материала">Рулон</param>
@@ -37080,7 +37080,7 @@
     <vendorCode>62760</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <param name="Длина" unit="м">10</param>
     <param name="Назначение материала">Для стен|Для фасадов|Для кровли|Для балконов</param>
     <param name="Тип использования">Для наружных работ</param>
@@ -37173,7 +37173,7 @@
     <vendorCode>62759</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <param name="Длина" unit="м">10</param>
     <param name="Назначение материала">Для стен|Для фасадов|Для кровли|Для балконов</param>
     <param name="Тип использования">Для наружных работ</param>
@@ -37700,7 +37700,7 @@
     <vendorCode>62763</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>73</quantity_in_stock>
+    <quantity_in_stock>72</quantity_in_stock>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Назначение материала">Для балконов|Для стен|Для кровли|Для фасадов</param>
     <param name="Форма поставляемого материала">Рулон</param>
@@ -38515,7 +38515,7 @@
     <vendorCode>1003-02К</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <param name="Вес" unit="кг">27</param>
     <param name="Высота" unit="см">120</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -38782,7 +38782,7 @@
     <vendorCode>EF-AWTS-250</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <param name="Вес" unit="кг">2.5</param>
     <param name="Цвет">Серый</param>
     <param name="Количество утяжелителей">2</param>
@@ -39111,7 +39111,7 @@
     <vendorCode>64023</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>14</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Расход материала" unit="кг/м2">1.4</param>
     <param name="Цвет">Серый</param>
     <param name="Консистенция">Полужидкая</param>
@@ -39167,7 +39167,7 @@
     <vendorCode>64021</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>81</quantity_in_stock>
+    <quantity_in_stock>79</quantity_in_stock>
     <param name="Расход материала" unit="кг/м2">1.4</param>
     <param name="Цвет">Серый</param>
     <param name="Консистенция">Полужидкая</param>
@@ -39422,7 +39422,7 @@
     <vendorCode>500162</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>799</quantity_in_stock>
+    <quantity_in_stock>769</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Эластичность материала">Да</param>
     <param name="Цвет">Черный</param>
@@ -39548,7 +39548,7 @@
     <vendorCode>500102</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>882</quantity_in_stock>
+    <quantity_in_stock>852</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Эластичность материала">Да</param>
     <param name="Цвет">Черный</param>
@@ -40422,7 +40422,7 @@
     <vendorCode>15/9О</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>23</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -40807,7 +40807,7 @@
     <vendorCode>42/13П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>262</quantity_in_stock>
+    <quantity_in_stock>212</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -40982,7 +40982,7 @@
     <vendorCode>15/13П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>442</quantity_in_stock>
+    <quantity_in_stock>422</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -41311,7 +41311,7 @@
     <param name="Внутрішній діаметр трубки ізоляції" unit="мм">114</param>
     <param name="Зовнішній діаметр ізоляції" unit="мм">140</param>
   </offer>
-  <offer id="1436387504" available="false">
+  <offer id="1436387504" available="true">
     <url>https://proekt24.com/p1436387504-kauchukovaya-izolyatsiya-dlya.html</url>
     <price>85</price>
     <price_old>101</price_old>
@@ -41332,7 +41332,7 @@
     <vendorCode>35/13П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock />
+    <quantity_in_stock>350</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -41507,7 +41507,7 @@
     <vendorCode>42/19П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>312</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -42560,7 +42560,7 @@
     <vendorCode>1002-05</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>42</quantity_in_stock>
+    <quantity_in_stock>41</quantity_in_stock>
     <param name="Вес" unit="кг">40</param>
     <param name="Высота" unit="см">170</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -42902,7 +42902,7 @@
     <param name="Размер">L</param>
     <param name="Тип">Открытый</param>
   </offer>
-  <offer id="1480671899" available="false">
+  <offer id="1480671899" available="true">
     <url>https://proekt24.com/p1480671899-shlem-bokserskij-boxer.html</url>
     <price>1247</price>
     <price_old>1485</price_old>
@@ -42920,7 +42920,7 @@
     <vendorCode>2027-02Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock />
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Вид шлема">Бокс</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Черный</param>
@@ -43311,7 +43311,7 @@
     <vendorCode>ВП54/9</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>242</quantity_in_stock>
+    <quantity_in_stock>42</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г4 (сильногорючий)</param>
     <param name="Длина" unit="м">2</param>
@@ -43422,7 +43422,7 @@
     <vendorCode>456789</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>23</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <param name="Длина" unit="м">1</param>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Ширина" unit="мм">50</param>
@@ -43589,7 +43589,7 @@
     <vendorCode>EF-AWTМ-400</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Количество утяжелителей">2</param>
     <param name="Особенности">Неопреновое покрытие|Подходит для ног и рук</param>
     <param name="Состояние">Новое</param>
@@ -47108,7 +47108,7 @@
     <vendorCode>КФ18006008З</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Длина" unit="см">180</param>
     <param name="Цвет">Зелёный</param>
     <param name="Материал">Пенополиэтилен</param>
@@ -47250,7 +47250,7 @@
     <vendorCode>56358</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <param name="Максимальная температура эксплуатации" unit="град.">90</param>
     <param name="Материал">Битум</param>
     <param name="Минимальная температура эксплуатации" unit="град.">-50</param>
@@ -47274,7 +47274,7 @@
     <vendorCode>56357</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>65</quantity_in_stock>
+    <quantity_in_stock>63</quantity_in_stock>
     <param name="Максимальная температура эксплуатации" unit="град.">90</param>
     <param name="Материал">Битум</param>
     <param name="Минимальная температура эксплуатации" unit="град.">-50</param>
@@ -48721,7 +48721,7 @@
     <vendorCode>112568</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>28</quantity_in_stock>
+    <quantity_in_stock>27</quantity_in_stock>
     <param name="Диаметр" unit="см">94</param>
     <param name="Цвет">Синий</param>
     <param name="Конструкция">Цельная</param>
@@ -50475,7 +50475,7 @@
     <vendorCode>EF-1818-2</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Цвет">Оранжевый</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -51627,7 +51627,7 @@
     <vendorCode>163107</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>98</quantity_in_stock>
     <param name="Вес" unit="г">1100</param>
     <param name="Диаметр" unit="см">28</param>
     <param name="Цвет">Фиолетовый</param>
@@ -51658,7 +51658,7 @@
     <vendorCode>163105</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Вес" unit="г">1100</param>
     <param name="Диаметр" unit="см">28</param>
     <param name="Цвет">Салатовый</param>
@@ -52167,7 +52167,7 @@
     <vendorCode>900081</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1002</quantity_in_stock>
+    <quantity_in_stock>996</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -52310,7 +52310,7 @@
     <vendorCode>900083</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>254</quantity_in_stock>
+    <quantity_in_stock>251</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -53118,7 +53118,7 @@
     <vendorCode>900056</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>32</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -54518,23 +54518,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>3</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">4</param>
+    <param name="Толщина" unit="мм">50</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">50</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">4</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1650778599" available="false">
     <url>https://proekt24.com/p1650778599-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -54806,25 +54806,25 @@
     <vendorCode>500065У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">6</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Вид основного сырья" unit="">Неорганическое</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">30</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Материал изоляции" unit="">Вспененный каучук</param>
+    <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">6</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">30</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1650784477" available="false">
     <url>https://proekt24.com/p1650784477-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -54841,23 +54841,23 @@
     <vendorCode>500095У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">9</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">9</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1650785235" available="false">
     <url>https://proekt24.com/p1650785235-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -54874,23 +54874,23 @@
     <vendorCode>500105У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
-    <param name="Толщина" unit="мм">10</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">10</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
+    <param name="Длина рулона, п.м." unit="">20</param>
   </offer>
   <offer id="1650786922" available="false">
     <url>https://proekt24.com/p1650786922-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -54907,23 +54907,23 @@
     <vendorCode>500135У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">13</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
+    <param name="Длина рулона, п.м." unit="">14</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">13</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1650786999" available="false">
     <url>https://proekt24.com/p1650786999-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -54940,24 +54940,24 @@
     <vendorCode>500195У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
-    <param name="Толщина" unit="мм">19</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">19</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">10</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
+    <param name="Длина рулона, п.м." unit="">10</param>
   </offer>
   <offer id="1650787068" available="false">
     <url>https://proekt24.com/p1650787068-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -54974,24 +54974,24 @@
     <vendorCode>500255У</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
-    <param name="Толщина" unit="мм">25</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">25</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">8</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
+    <param name="Длина рулона, п.м." unit="">8</param>
   </offer>
   <offer id="1650787181" available="false">
     <url>https://proekt24.com/p1650787181-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -55429,7 +55429,7 @@
     <vendorCode>10/9П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2022</quantity_in_stock>
+    <quantity_in_stock>2020</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -65898,7 +65898,7 @@
     <vendorCode>180060015СТ1</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>142</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <param name="Длина" unit="см">180</param>
     <param name="Цвет">Серый</param>
     <param name="Количество слоев">Однослойные</param>
@@ -67695,7 +67695,7 @@
     <vendorCode>20118</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>661</quantity_in_stock>
+    <quantity_in_stock>656</quantity_in_stock>
     <param name="Армированный скотч">Да</param>
     <param name="Относительное удлинение на разрыв" unit="%">3</param>
     <param name="Длина" unit="м">25</param>
@@ -68118,7 +68118,7 @@
     <vendorCode>Н11006005ФТ1</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <param name="Цвет">Фиолетовый</param>
     <param name="Материал">Пенополиэтилен</param>
     <param name="Особенности">Стяжки в комплекте</param>
@@ -68351,7 +68351,7 @@
     <vendorCode>81114</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>106</quantity_in_stock>
+    <quantity_in_stock>102</quantity_in_stock>
     <param name="Вес" unit="кг">0.26</param>
     <param name="Длина листа" unit="см">80</param>
     <param name="Применение материала">Дверные панели|Крыша|Двери|Крышка багажника|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
@@ -69362,7 +69362,7 @@
     <vendorCode>EF-2017-С</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <param name="Цвет">Синий</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -69963,7 +69963,7 @@
     <vendorCode>889024</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>46</quantity_in_stock>
+    <quantity_in_stock>44</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
     <param name="Совместимость с моделью">206|Mondeo|Lupo|Sonata|Sebring|Q5|Focus|RAV4|Primera|Getz|Camry|Caliber|C4|Jazz|Fiesta|Dodge|Matiz|Chrysler|Fusion|Nissan Maxima|A4|Renault Megane|Colt|Santa Fe|Tucson|Tiguan|Almera|Scorpio|6|Yaris|Avensis|Civic|Accord|A6|Passat|C2|C5|Q7|XC90|Ceed|Lancer|Peugeot 206</param>
@@ -70222,7 +70222,7 @@
     <vendorCode>EF-2017-СА</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <param name="Цвет">Салатовый</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -70349,7 +70349,7 @@
     <vendorCode>EF-1812-4</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Длина" unit="см">60</param>
     <param name="Цвет">Красный</param>
     <param name="Конструкция">Ленточная</param>
@@ -71035,7 +71035,7 @@
     <vendorCode>163118</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>49</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <param name="Вес" unit="г">1100</param>
     <param name="Диаметр" unit="см">28</param>
     <param name="Цвет">Бирюзовый</param>
@@ -71652,7 +71652,7 @@
     <vendorCode>56390</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>199</quantity_in_stock>
+    <quantity_in_stock>194</quantity_in_stock>
     <param name="Вес" unit="кг">0.78</param>
     <param name="Длина листа" unit="см">50</param>
     <param name="Применение материала">Дверные панели|Крыша|Двери|Крышка багажника|Потолок автомобиля|Капот|Стенки багажника|Колесные арки|Пол автомобиля|Пол багажника</param>
@@ -71867,7 +71867,7 @@
     <vendorCode>30015</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>34</quantity_in_stock>
     <param name="Вес" unit="кг">0.26</param>
     <param name="Длина листа" unit="см">100</param>
     <param name="Применение материала">Дверные панели|Крыша|Двери|Крышка багажника|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
@@ -71930,7 +71930,7 @@
     <vendorCode>30012</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>20</quantity_in_stock>
+    <quantity_in_stock>19</quantity_in_stock>
     <param name="Вес" unit="кг">0.72</param>
     <param name="Длина листа" unit="см">100</param>
     <param name="Применение материала">Дверные панели|Крыша|Двери|Крышка багажника|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
@@ -72387,8 +72387,8 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -72412,8 +72412,8 @@
     <quantity_in_stock />
     <param name="Цвет">Бежевый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">12</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -72436,12 +72436,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">12</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="1808586955" available="false">
     <url>https://proekt24.com/p1808586955-list-eva-eva.html</url>
@@ -72459,8 +72459,8 @@
     <vendorCode>832624</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">1500</param>
     <param name="Цвет">Коричневый</param>
+    <param name="Длина" unit="мм">1500</param>
     <param name="Ширина" unit="мм">1000</param>
     <param name="Материал" unit="">Резина</param>
     <param name="Тип полимера" unit="">EVA</param>
@@ -72484,11 +72484,11 @@
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
     <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Длина" unit="">2500.0</param>
-    <param name="Ширина" unit="">1400.0</param>
+    <param name="Ширина" unit="">1400</param>
   </offer>
   <offer id="1808586957" available="false">
     <url>https://proekt24.com/p1808586957-list-eva-eva.html</url>
@@ -72509,10 +72509,10 @@
     <param name="Материал">Резина</param>
     <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Ширина" unit="">1400.0</param>
-    <param name="Длина" unit="">2500.0</param>
+    <param name="Ширина" unit="">1400</param>
   </offer>
   <offer id="1810878497" available="true">
     <url>https://proekt24.com/p1810878497-obruch-gimnasticheskij-metallicheskij.html</url>
@@ -72864,7 +72864,7 @@
     <vendorCode>55718</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>555</quantity_in_stock>
+    <quantity_in_stock>548</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Необходимость нагрева">Нет</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
@@ -72895,7 +72895,7 @@
     <vendorCode>55720</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>673</quantity_in_stock>
+    <quantity_in_stock>670</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Необходимость нагрева">Нет</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
@@ -73226,7 +73226,7 @@
     <vendorCode>163100</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>48</quantity_in_stock>
     <param name="Вес" unit="г">1100</param>
     <param name="Диаметр" unit="см">28</param>
     <param name="Цвет">Черный</param>
@@ -74285,7 +74285,7 @@
     <vendorCode>888920</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>150</quantity_in_stock>
+    <quantity_in_stock>147</quantity_in_stock>
     <param name="Длина" unit="см">200</param>
     <param name="Цвет">Черный</param>
     <param name="Материал чехла">Искусственная кожа</param>
@@ -74369,7 +74369,7 @@
     <vendorCode>888922</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>280</quantity_in_stock>
+    <quantity_in_stock>279</quantity_in_stock>
     <param name="Длина" unit="см">200</param>
     <param name="Цвет">Синий</param>
     <param name="Материал чехла">Искусственная кожа</param>
@@ -75705,11 +75705,11 @@
     <vendorCode>832627</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>1</quantity_in_stock>
-    <param name="Высота" unit="мм">12</param>
-    <param name="Длина" unit="мм">2500</param>
     <param name="Цвет">Черный</param>
     <param name="Тип полимера">EVA</param>
     <param name="Форма поставляемого сырья">Лист</param>
+    <param name="Высота" unit="мм">12</param>
+    <param name="Длина" unit="мм">2500</param>
     <param name="Ширина" unit="мм">1400</param>
   </offer>
   <offer id="1876617154" available="false">
@@ -77932,7 +77932,7 @@
     <name>Поролон для спортивних матов 2000х1000х100 мм</name>
     <vendorCode>888999</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>79</quantity_in_stock>
+    <quantity_in_stock>73</quantity_in_stock>
     <param name="Толщина" unit="мм">100</param>
     <param name="Плотность, кг\м3" unit="кг\м3">50</param>
   </offer>
@@ -78196,7 +78196,7 @@
     <vendorCode>889113</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>708</quantity_in_stock>
+    <quantity_in_stock>714</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -78971,7 +78971,7 @@
     <vendorCode>889119</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1305</quantity_in_stock>
+    <quantity_in_stock>1275</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
@@ -79050,7 +79050,7 @@
     <param name="Ширина" unit="мм">300</param>
     <param name="Плотность" unit="кг/м3">33</param>
   </offer>
-  <offer id="1944561059" available="false">
+  <offer id="1944561059" available="true">
     <url>https://proekt24.com/p1944561059-myach-massazhnyj-oval.html</url>
     <price>227</price>
     <price_old>270</price_old>
@@ -79068,7 +79068,7 @@
     <vendorCode>10314</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>0</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Цвет">Разные цвета</param>
     <param name="Состояние">Новое</param>
     <param name="Материал">Пластик</param>
@@ -79686,23 +79686,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Толщина" unit="мм">9</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">9</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1949272598" available="false">
     <url>https://proekt24.com/p1949272598-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -79723,25 +79723,25 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">6</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Максимальная рабочая температура" unit="">120</param>
+    <param name="Минимальная рабочая температура" unit="">-100</param>
+    <param name="Материал изоляции" unit="">Вспененный каучук</param>
+    <param name="Срок службы" unit="">25</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
     <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
     <param name="Вид основного сырья" unit="">Неорганическое</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
     <param name="Длина рулона, п.м." unit="">30</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
-    <param name="Материал изоляции" unit="">Вспененный каучук</param>
-    <param name="Минимальная рабочая температура" unit="">-100</param>
-    <param name="Срок службы" unit="">25</param>
     <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">6</param>
-    <param name="Плотность" unit="">55</param>
   </offer>
   <offer id="1949272599" available="false">
     <url>https://proekt24.com/p1949272599-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -79762,23 +79762,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Толщина" unit="мм">13</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">13</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="1950102470" available="true">
     <url>https://proekt24.com/p1950102470-dihtung-uplotnitelnaya-zvukoizolyatsionnaya.html</url>
@@ -80026,7 +80026,7 @@
     <vendorCode>Н11006005ЗТ1</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>21</quantity_in_stock>
+    <quantity_in_stock>20</quantity_in_stock>
     <param name="Длина" unit="см">110</param>
     <param name="Цвет">Зелёный</param>
     <param name="Материал">Пенополиэтилен</param>
@@ -80204,7 +80204,7 @@
     <vendorCode>EF-1818-8</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>7</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <param name="Цвет">Серый</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -81980,7 +81980,7 @@
     <vendorCode>889149</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Длина" unit="см">100</param>
     <param name="Цвет">Черный</param>
     <param name="Состояние">Новое</param>
@@ -84561,12 +84561,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2008148404" available="false">
     <url>https://proekt24.com/p2008148404-zhgut-uplotnitelnyj-profilnyj.html</url>
@@ -87433,7 +87433,7 @@
     <vendorCode>889364</vendorCode>
     <country_of_origin>Пакистан</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <param name="Вид шлема">Карате</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Черный</param>
@@ -88188,9 +88188,9 @@
     <vendorCode>889390</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">1500</param>
     <param name="Цвет">Коричневый</param>
     <param name="Материал">Резина</param>
+    <param name="Длина" unit="мм">1500</param>
     <param name="Ширина" unit="мм">1000</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
@@ -88352,7 +88352,7 @@
     <vendorCode>889386</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>981</quantity_in_stock>
+    <quantity_in_stock>859</quantity_in_stock>
     <param name="Длина" unit="м">20</param>
     <param name="Максимальная рабочая температура" unit="град.">200</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -88791,8 +88791,8 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -88813,8 +88813,8 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -88978,14 +88978,14 @@
     <vendorCode>889388</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>877</quantity_in_stock>
+    <quantity_in_stock>827</quantity_in_stock>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Форма поставки материала">Рулон</param>
-    <param name="Вид основного сырья">Неорганическое</param>
-    <param name="Армированная фольга" unit="">Да</param>
+    <param name="Армированная фольга">Да</param>
     <param name="Длина рулона, п.м." unit="">50</param>
     <param name="Максимальная рабочая температура" unit="">100</param>
     <param name="Толщина (мкм)" unit="мкм">100</param>
+    <param name="Вид основного сырья" unit="">Неорганическое</param>
+    <param name="Форма поставки материала" unit="">Рулон</param>
   </offer>
   <offer id="2071858485" available="false">
     <url>https://proekt24.com/p2071858485-list-eva-eva.html</url>
@@ -89003,8 +89003,8 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -89220,7 +89220,7 @@
     <vendorCode>56789</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>119</quantity_in_stock>
+    <quantity_in_stock>117</quantity_in_stock>
     <param name="Вес упаковки" unit="кг">8.5</param>
     <param name="Длина" unit="м">10</param>
     <param name="Длина упаковки" unit="мм">50</param>
@@ -89936,7 +89936,7 @@
     <vendorCode>889440</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>124</quantity_in_stock>
+    <quantity_in_stock>121</quantity_in_stock>
     <param name="Длина рулона" unit="м">50</param>
     <param name="Максимальная температура эксплуатации" unit="">200</param>
     <param name="Минимальная температура эксплуатации" unit="">-30</param>
@@ -90504,7 +90504,7 @@
     <vendorCode>ВП127/13</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>112</quantity_in_stock>
+    <quantity_in_stock>102</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г4 (сильногорючий)</param>
     <param name="Длина" unit="м">2</param>
@@ -91143,7 +91143,7 @@
     <vendorCode>889451</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>18</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Черный</param>
     <param name="Материал">Искусственная кожа</param>
@@ -114238,7 +114238,7 @@
     <vendorCode>889502</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>89</quantity_in_stock>
+    <quantity_in_stock>88</quantity_in_stock>
     <param name="Длина рулона" unit="м">50</param>
     <param name="Максимальная температура эксплуатации" unit="">200</param>
     <param name="Минимальная температура эксплуатации" unit="">-30</param>
@@ -114365,7 +114365,7 @@
     <vendorCode>57440</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>34</quantity_in_stock>
+    <quantity_in_stock>28</quantity_in_stock>
     <param name="Длина листа" unit="см">25</param>
     <param name="Тип">Шумоизоляция</param>
     <param name="Ширина листа" unit="см">10</param>
@@ -114674,7 +114674,7 @@
     <vendorCode>889514</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>65</quantity_in_stock>
+    <quantity_in_stock>64</quantity_in_stock>
     <param name="Длина листа" unit="">2</param>
     <param name="Площадь листа" unit="">2</param>
     <param name="Тип" unit="">Шумоизоляция</param>
@@ -115228,7 +115228,7 @@
     <vendorCode>9000319</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3216</quantity_in_stock>
+    <quantity_in_stock>3116</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -115289,7 +115289,7 @@
     <vendorCode>321609</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>698</quantity_in_stock>
+    <quantity_in_stock>691</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Серый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -115363,7 +115363,7 @@
     <vendorCode>9000419</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1500</quantity_in_stock>
+    <quantity_in_stock>1552</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -115393,7 +115393,7 @@
     <vendorCode>8890279</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>789</quantity_in_stock>
+    <quantity_in_stock>782</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Серый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -115487,7 +115487,7 @@
     <vendorCode>321409</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1487</quantity_in_stock>
+    <quantity_in_stock>1484</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Серый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -115561,7 +115561,7 @@
     <vendorCode>9000819</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>92</quantity_in_stock>
+    <quantity_in_stock>86</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -115800,7 +115800,7 @@
     <vendorCode>9003019</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>24</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -117812,7 +117812,7 @@
     <vendor>Нормаизол</vendor>
     <vendorCode>889389</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>529</quantity_in_stock>
+    <quantity_in_stock>499</quantity_in_stock>
     <param name="Материал" unit="">Бумага</param>
     <param name="Тип" unit="">Фольга</param>
   </offer>
@@ -118118,7 +118118,7 @@
     <vendorCode>57097</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>169</quantity_in_stock>
+    <quantity_in_stock>166</quantity_in_stock>
     <param name="Вес" unit="кг">0.64</param>
     <param name="Длина листа" unit="см">50</param>
     <param name="Применение материала">Дверные панели|Крыша|Двери|Крышка багажника|Потолок автомобиля|Стенки багажника|Колесные арки|Пол автомобиля|Пол багажника</param>
@@ -118498,13 +118498,13 @@
     <vendorCode>EF-2709-GB</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">62</param>
     <param name="Цвет">Серый</param>
     <param name="Состояние">Новое</param>
+    <param name="Длина" unit="мм">62</param>
     <param name="Ширина" unit="мм">40</param>
-    <param name="Форма" unit="">Прямоугольная</param>
     <param name="Материал" unit="">Пластик</param>
     <param name="Складная конструкция для хранения и транспортировки" unit="">Да</param>
+    <param name="Форма" unit="">Прямоугольная</param>
   </offer>
   <offer id="2403113424" available="false">
     <url>https://proekt24.com/p2403113424-massazhnyj-kovrik-easyfit.html</url>
@@ -118525,13 +118525,13 @@
     <vendorCode>EF-2709-VW</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">62</param>
     <param name="Цвет">Фиолетовый</param>
     <param name="Состояние">Новое</param>
+    <param name="Длина" unit="мм">62</param>
     <param name="Ширина" unit="мм">40</param>
-    <param name="Форма" unit="">Прямоугольная</param>
     <param name="Материал" unit="">Пластик</param>
     <param name="Складная конструкция для хранения и транспортировки" unit="">Да</param>
+    <param name="Форма" unit="">Прямоугольная</param>
   </offer>
   <offer id="2403113425" available="true">
     <url>https://proekt24.com/p2403113425-massazhnyj-kovrik-easyfit.html</url>
@@ -118552,13 +118552,13 @@
     <vendor>EasyFit</vendor>
     <vendorCode>EF-2709-BW</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3</quantity_in_stock>
-    <param name="Длина" unit="см">62</param>
+    <quantity_in_stock>2</quantity_in_stock>
     <param name="Цвет">Белый</param>
     <param name="Материал">Пластик</param>
     <param name="Складная конструкция для хранения и транспортировки">Да</param>
     <param name="Состояние">Новое</param>
     <param name="Форма">Прямоугольная</param>
+    <param name="Длина" unit="см">62</param>
     <param name="Ширина" unit="см">40</param>
   </offer>
   <offer id="2406748097" available="true">
@@ -119156,7 +119156,7 @@
     <vendorCode>889573У</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="мм">5</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -119223,7 +119223,7 @@
     <vendorCode>889564У</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>58</quantity_in_stock>
+    <quantity_in_stock>60</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -121188,8 +121188,8 @@
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="см">120</param>
     <param name="Материал">Пластик</param>
+    <param name="Длина" unit="см">120</param>
   </offer>
   <offer id="2538678541" available="true">
     <url>https://proekt24.com/p2538678541-zhgut-uplotnitelnyj-belyj.html</url>
@@ -121724,7 +121724,7 @@
     <vendorCode>2011-N3Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>26</quantity_in_stock>
     <param name="Длина" unit="см">24</param>
     <param name="Цвет">Черный</param>
     <param name="Материал">Искусственная кожа</param>
@@ -122054,7 +122054,7 @@
     <vendorCode>2028-N1К</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>11</quantity_in_stock>
     <param name="Вид шлема">Бокс</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Красный</param>
@@ -124740,7 +124740,7 @@
     <vendorCode>П60/60ФА</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -125066,7 +125066,7 @@
     <param name="Толщина изоляции" unit="мм">60</param>
     <param name="Форма поставки материала">Полая труба</param>
   </offer>
-  <offer id="2642803763" available="true">
+  <offer id="2642803763" available="false">
     <url>https://proekt24.com/p2642803763-grusha-bokserskaya-boxer.html</url>
     <price>989</price>
     <price_old>1178</price_old>
@@ -125083,7 +125083,7 @@
     <vendorCode>1006-01Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Вес" unit="кг">13</param>
     <param name="Высота" unit="см">95</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -125275,12 +125275,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2656466289" available="false">
     <url>https://proekt24.com/p2656466289-kauchukovaya-zvukoizolyatsionnaya-lenta.html</url>
@@ -126294,7 +126294,7 @@
     <vendor>Шумофф</vendor>
     <vendorCode>889651</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>164</quantity_in_stock>
+    <quantity_in_stock>163</quantity_in_stock>
     <param name="Консистенция">Аэрозоль</param>
     <param name="Объем" unit="мл">300</param>
   </offer>
@@ -127522,7 +127522,7 @@
     <vendorCode>889666</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>556</quantity_in_stock>
+    <quantity_in_stock>553</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Необходимость нагрева">Нет</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
@@ -128402,9 +128402,9 @@
     <vendorCode>889720</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">1500</param>
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Длина" unit="мм">1500</param>
     <param name="Ширина" unit="мм">1000</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
@@ -128551,7 +128551,7 @@
     <vendorCode>EF-1063-Bl</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <param name="Цвет">Синий</param>
     <param name="Состояние">Новое</param>
     <param name="Тип">Массажный</param>
@@ -128573,7 +128573,7 @@
     <vendorCode>EF-1063-V</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>11</quantity_in_stock>
+    <quantity_in_stock>10</quantity_in_stock>
     <param name="Цвет">Фиолетовый</param>
     <param name="Состояние">Новое</param>
     <param name="Тип">Массажный</param>
@@ -129894,8 +129894,8 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1500</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
@@ -130833,23 +130833,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>10</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">4</param>
+    <param name="Толщина" unit="мм">50</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">50</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">4</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="2892324455" available="true">
     <url>https://proekt24.com/p2892324455-penoplastovaya-skorlupa-5760.html</url>
@@ -131245,9 +131245,9 @@
     <vendorCode>889753</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">1400</param>
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Длина" unit="мм">1400</param>
     <param name="Ширина" unit="мм">1000</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
@@ -131601,8 +131601,8 @@
     <vendorCode>EF-3002-V</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>4</quantity_in_stock>
-    <param name="Длина" unit="см">15</param>
     <param name="Состояние">Новое</param>
+    <param name="Длина" unit="см">15</param>
     <param name="Вес" unit="">310</param>
     <param name="Цвет" unit="">Фиолетовый</param>
     <param name="Материал" unit="">Резина</param>
@@ -131968,14 +131968,14 @@
     <vendorCode>889771</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Длина" unit="мм">1500</param>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Ширина" unit="мм">1000</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Длина" unit="">1500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
+    <param name="Ширина" unit="">1000</param>
   </offer>
   <offer id="2949643577" available="true">
     <url>https://proekt24.com/p2949643577-zhgut-uplotnitelnyj-300.html</url>
@@ -132018,24 +132018,24 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>7</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Эластичность материала">Да</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Длина рулона, п.м." unit="">15</param>
+    <param name="Толщина" unit="мм">6</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Эластичность материала">Да</param>
+    <param name="Теплопроводность" unit="">0.032</param>
     <param name="Класс материала по теплопроводности" unit="">Низкая</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
+    <param name="Экологическая безопасность материала" unit="">Безопасен</param>
     <param name="Материал изоляции" unit="">Вспененный каучук</param>
+    <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Необходимость нагрева" unit="">Нет</param>
-    <param name="Теплопроводность" unit="">0.032</param>
-    <param name="Толщина" unit="">6</param>
-    <param name="Плотность" unit="">55</param>
-    <param name="Экологическая безопасность материала" unit="">Безопасен</param>
+    <param name="Длина рулона, п.м." unit="">15</param>
   </offer>
   <offer id="2955927020" available="true">
     <url>https://proekt24.com/p2955927020-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -132053,23 +132053,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>5</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Эластичность материала">Да</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">7</param>
+    <param name="Толщина" unit="мм">13</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Эластичность материала">Да</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">13</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">7</param>
   </offer>
   <offer id="2955927021" available="true">
     <url>https://proekt24.com/p2955927021-vspenennyj-kauchuk-folgirovannyj.html</url>
@@ -132087,23 +132087,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>29</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Эластичность материала">Да</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
-    <param name="Толщина" unit="мм">6</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">6</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">15</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Эластичность материала">Да</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
     <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">15</param>
   </offer>
   <offer id="2964212217" available="true">
     <url>https://proekt24.com/p2964212217-zaschita-pahovaya-fgt.html</url>
@@ -132340,23 +132340,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>11</quantity_in_stock>
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Эластичность материала">Да</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">6</param>
+    <param name="Толщина" unit="мм">32</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Эластичность материала">Да</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
     <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">32</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">6</param>
   </offer>
   <offer id="3000833234" available="true">
     <url>https://proekt24.com/p3000833234-vibroizolyatsiya-avtomobilnaya-sandwich.html</url>
@@ -132468,7 +132468,7 @@
     <vendorCode>56432</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>74</quantity_in_stock>
+    <quantity_in_stock>66</quantity_in_stock>
     <param name="Длина листа" unit="см">50</param>
     <param name="Площадь листа" unit="кв.м">0.185</param>
     <param name="Совместимость с моделью">500x</param>
@@ -132541,7 +132541,7 @@
     <vendorCode>889791</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2917</quantity_in_stock>
+    <quantity_in_stock>2911</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
@@ -133333,13 +133333,13 @@
     <vendorCode>889780</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Высота" unit="мм">10</param>
-    <param name="Длина" unit="мм">1450</param>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Ширина" unit="мм">1000</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
+    <param name="Ширина" unit="">1000</param>
   </offer>
   <offer id="3054617340" available="false">
     <url>https://proekt24.com/p3054617340-list-eva-eva.html</url>
@@ -133358,11 +133358,11 @@
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
     <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Высота" unit="">10.0</param>
-    <param name="Ширина" unit="">1450.0</param>
-    <param name="Длина" unit="">2500.0</param>
+    <param name="Ширина" unit="">1450</param>
   </offer>
   <offer id="3054617341" available="true">
     <url>https://proekt24.com/p3054617341-list-eva-eva.html</url>
@@ -133382,9 +133382,9 @@
     <quantity_in_stock>21</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2500</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1450</param>
@@ -133401,15 +133401,15 @@
     <name>Лист ЭВА (EVA) черный 1450×1250х10 мм (автоковер, сота)</name>
     <vendorCode>889773</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>19</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Высота" unit="">10.0</param>
-    <param name="Ширина" unit="">1250.0</param>
-    <param name="Длина" unit="">1450.0</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
+    <param name="Ширина" unit="">1250</param>
   </offer>
   <offer id="3054617343" available="true">
     <url>https://proekt24.com/p3054617343-list-eva-eva.html</url>
@@ -133429,12 +133429,12 @@
     <quantity_in_stock>20</quantity_in_stock>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Высота" unit="">10.0</param>
-    <param name="Ширина" unit="">1450.0</param>
-    <param name="Длина" unit="">2500.0</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
+    <param name="Ширина" unit="">1450</param>
   </offer>
   <offer id="3054617344" available="true">
     <url>https://proekt24.com/p3054617344-list-eva-eva.html</url>
@@ -133453,9 +133453,9 @@
     <quantity_in_stock>20</quantity_in_stock>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2500</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1450</param>
@@ -133474,15 +133474,15 @@
     <name>Лист ЭВА (EVA) черный 1450×1250х10 мм (автоковер, ромб)</name>
     <vendorCode>889774</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Высота" unit="">10.0</param>
-    <param name="Ширина" unit="">1250.0</param>
-    <param name="Длина" unit="">1450.0</param>
-    <param name="Совместимость с маркой" unit="">ЗИМ</param>
+    <param name="Ширина" unit="">1250</param>
   </offer>
   <offer id="3054891791" available="false">
     <url>https://proekt24.com/p3054891791-akkumulyatornaya-batareya-nkon.html</url>
@@ -144844,7 +144844,7 @@
     <param name="Состояние">Новое</param>
     <param name="Тип">Гладкий</param>
   </offer>
-  <offer id="3169993355" available="true">
+  <offer id="3169993355" available="false">
     <url>https://proekt24.com/p3169993355-massazhnyj-kovrik-easyfit.html</url>
     <price>818</price>
     <price_old>974</price_old>
@@ -144864,14 +144864,14 @@
     <vendor>EasyFit</vendor>
     <vendorCode>EF-2709-BLW</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock />
+    <param name="Цвет">Синий</param>
     <param name="Вес" unit="г">700</param>
     <param name="Длина" unit="мм">70</param>
-    <param name="Цвет">Синий</param>
     <param name="Ширина" unit="мм">42</param>
-    <param name="Толщина" unit="">2.0</param>
     <param name="Материал" unit="">Пластик</param>
     <param name="Складная конструкция для хранения и транспортировки" unit="">Да</param>
+    <param name="Толщина" unit="">2</param>
   </offer>
   <offer id="3169993356" available="true">
     <url>https://proekt24.com/p3169993356-polusfera-massazhnaya-kinderbol.html</url>
@@ -144913,7 +144913,7 @@
     <vendorCode>EF-1071-R</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Цвет">Красный</param>
     <param name="Материал">PVC</param>
   </offer>
@@ -150202,7 +150202,7 @@
     <vendorCode>500041</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>257</quantity_in_stock>
+    <quantity_in_stock>255</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -150996,7 +150996,7 @@
     <param name="Толщина" unit="">4</param>
     <param name="Плотность" unit="">55</param>
   </offer>
-  <offer id="3190918962" available="true">
+  <offer id="3190918962" available="false">
     <url>https://proekt24.com/p3190918962-vspenennyj-kauchuk-samokleyuschijsya.html</url>
     <price>4005</price>
     <price_old>4768</price_old>
@@ -151010,7 +151010,7 @@
     <vendorCode>889851У</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -151147,7 +151147,7 @@
     <vendorCode>889843</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1379</quantity_in_stock>
+    <quantity_in_stock>1336</quantity_in_stock>
     <param name="Длина листа" unit="см">50</param>
     <param name="Применение материала">Двери|Дверные панели|Капот|Колесные арки|Крыша|Крышка багажника|Пол автомобиля|Пол багажника|Потолок автомобиля|Стенки багажника</param>
     <param name="Необходимость нагрева">Нет</param>
@@ -151178,7 +151178,7 @@
     <vendorCode>889844</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>281</quantity_in_stock>
+    <quantity_in_stock>245</quantity_in_stock>
     <param name="Длина листа" unit="см">50</param>
     <param name="Применение материала">Двери|Дверные панели|Капот|Колесные арки|Крыша|Крышка багажника|Пол автомобиля|Пол багажника|Потолок автомобиля|Стенки багажника</param>
     <param name="Необходимость нагрева">Нет</param>
@@ -151190,19 +151190,27 @@
     <param name="Совместимость с моделью">Peugeot 206|Passat|C2|C4|Tucson|6|Camry|Sebring|A6|Jazz|Matiz|Dodge|Scorpio|Sonata|Tiguan|Civic|Fiesta|Santa Fe|Almera|Renault Megane|Colt|Mondeo|Avensis|Lancer|Lupo|Accord|Getz|Caliber|C5|A4|Focus|RAV4|Chrysler|Yaris|Nissan Maxima|Fusion|Ceed|Q5|Q7|Primera|XC90</param>
   </offer>
   <offer id="3195956229" available="true">
-    <url>https://proekt24.com/p3195956229-avtokovrik-eva-chernyj.html</url>
+    <url>https://proekt24.com/p3195956229-list-eva-eva.html</url>
     <price>2388</price>
     <price_old>2842</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>113645999</categoryId>
+    <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
+    <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
-    <name>Автоковрик ЭВА черный 2600х1500х10 мм (РОМБ)</name>
+    <name>Лист ЭВА (EVA) черный 2600х1500х10 мм (автоковер, ромб)</name>
     <vendorCode>889847</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>4</quantity_in_stock>
     <param name="Цвет">Черный</param>
-    <param name="Совместимость с моделью">Tacoma</param>
+    <param name="Материал">Резина</param>
+    <param name="Совместимость с маркой">ЗИМ</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Длина" unit="">2600</param>
+    <param name="Тип полимера" unit="">EVA</param>
+    <param name="Форма поставляемого сырья" unit="">Лист</param>
+    <param name="Ширина" unit="">1500</param>
   </offer>
   <offer id="3196132075" available="false">
     <url>https://proekt24.com/p3196132075-shlem-lev-sport.html</url>
@@ -151266,7 +151274,7 @@
     <vendorCode>889535</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>41</quantity_in_stock>
+    <quantity_in_stock>38</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
     <param name="Тип использования" unit="">Универсальный</param>
@@ -151564,7 +151572,7 @@
     <vendorCode>889858</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>4</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Вес" unit="кг">1</param>
     <param name="Диаметр нити" unit="мм">1.75</param>
     <param name="Материал">PLA</param>
@@ -151886,7 +151894,7 @@
     <vendorCode>EF-1071-V</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Цвет">Фиолетовый</param>
     <param name="Материал">PVC</param>
   </offer>
@@ -151937,7 +151945,7 @@
     <vendorCode>200060010С</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>12</quantity_in_stock>
     <param name="Длина" unit="см">200</param>
     <param name="Цвет">Серый</param>
     <param name="Толщина" unit="мм">10</param>
@@ -152097,7 +152105,7 @@
     <vendorCode>1225TTB-XL</vendorCode>
     <country_of_origin>Пакистан</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал">Хлопок</param>
     <param name="Размер">XL</param>
@@ -152120,24 +152128,24 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">8</param>
+    <param name="Толщина" unit="мм">25</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">25</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">8</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="3265210953" available="false">
     <url>https://proekt24.com/p3265210953-vspenennyj-kauchuk-rulon.html</url>
@@ -152224,23 +152232,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">19</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">10</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">19</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">10</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="3265210956" available="false">
     <url>https://proekt24.com/p3265210956-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -152328,23 +152336,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Толщина" unit="мм">9</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">9</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">20</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="3265210959" available="false">
     <url>https://proekt24.com/p3265210959-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -152796,26 +152804,26 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">6</param>
+    <param name="Цвет">Черный</param>
+    <param name="Плотность" unit="кг/м³">55</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Максимальная рабочая температура" unit="">120</param>
+    <param name="Минимальная рабочая температура" unit="">-100</param>
+    <param name="Материал изоляции" unit="">Вспененный каучук</param>
+    <param name="Срок службы" unit="">25</param>
+    <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
     <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
     <param name="Вид основного сырья" unit="">Неорганическое</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
     <param name="Длина рулона, п.м." unit="">30</param>
-    <param name="Максимальная рабочая температура" unit="">120</param>
-    <param name="Материал изоляции" unit="">Вспененный каучук</param>
-    <param name="Минимальная рабочая температура" unit="">-100</param>
-    <param name="Срок службы" unit="">25</param>
     <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">6</param>
-    <param name="Форма поставляемого сырья" unit="">Рулон</param>
-    <param name="Плотность" unit="">55</param>
   </offer>
   <offer id="3265210972" available="false">
     <url>https://proekt24.com/p3265210972-vspenennyj-kauchuk-samokleyuschijsya.html</url>
@@ -152901,23 +152909,23 @@
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
-    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
-    <param name="Цвет">Черный</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
-    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
-    <param name="Степень жесткости">Мягкий</param>
+    <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
+    <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Ширина" unit="мм">1000</param>
+    <param name="Толщина" unit="мм">13</param>
+    <param name="Цвет">Черный</param>
     <param name="Плотность" unit="кг/м³">55</param>
-    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
-    <param name="Вид синтетического каучука" unit="">Вспененный</param>
-    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
+    <param name="Степень жесткости">Мягкий</param>
     <param name="Максимальная рабочая температура" unit="">120</param>
     <param name="Минимальная рабочая температура" unit="">-100</param>
     <param name="Срок службы" unit="">25</param>
-    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
-    <param name="Тип каучука" unit="">Синтетический</param>
-    <param name="Толщина" unit="">13</param>
     <param name="Форма поставляемого сырья" unit="">Рулон</param>
+    <param name="Тип каучука" unit="">Синтетический</param>
+    <param name="Вид синтетического каучука" unit="">Вспененный</param>
+    <param name="Вид натурального каучука" unit="">Высокосортный натуральный каучук</param>
+    <param name="Длина рулона, п.м." unit="">14</param>
+    <param name="Теплопроводность (Вт/мК)" unit="">0.032</param>
   </offer>
   <offer id="3265210975" available="false">
     <url>https://proekt24.com/p3265210975-vspenennyj-kauchuk-rulon.html</url>
@@ -153343,10 +153351,10 @@
     <vendorCode>EF-2752</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
+    <param name="Цвет">Зелёный</param>
     <param name="Тип">Аппликаторы статические</param>
     <param name="Длина" unit="мм">350</param>
     <param name="Ширина" unit="мм">275</param>
-    <param name="Цвет">Зелёный</param>
   </offer>
   <offer id="3313281806" available="false">
     <url>https://proekt24.com/p3313281806-myach-massazhnyj-easyfit.html</url>
@@ -153354,6 +153362,16 @@
     <price_old>286</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>155337379</categoryId>
+    <picture>https://images.prom.ua/7982573243_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573235_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573239_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573236_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573238_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573237_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573240_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573241_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573244_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982573242_myach-massazhnyj-easyfit.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
     <name>Мяч массажный EasyFit каучук 6.5 см синий</name>
@@ -153362,6 +153380,10 @@
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
     <param name="Цвет">Синий</param>
+    <param name="Состояние">Новое</param>
+    <param name="Тип">Массажный</param>
+    <param name="Диаметр" unit="">6.5</param>
+    <param name="Материал" unit="">Каучук</param>
   </offer>
   <offer id="3313281807" available="false">
     <url>https://proekt24.com/p3313281807-myach-massazhnyj-easyfit.html</url>
@@ -153369,6 +153391,14 @@
     <price_old>286</price_old>
     <currencyId>UAH</currencyId>
     <categoryId>155337379</categoryId>
+    <picture>https://images.prom.ua/7982585197_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585200_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585198_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585199_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585201_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585202_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585204_myach-massazhnyj-easyfit.jpg</picture>
+    <picture>https://images.prom.ua/7982585203_myach-massazhnyj-easyfit.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
     <name>Мяч массажный EasyFit каучук 6.5 см черный</name>
@@ -153377,6 +153407,10 @@
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
+    <param name="Состояние">Новое</param>
+    <param name="Тип">Массажный</param>
+    <param name="Диаметр" unit="">6.5</param>
+    <param name="Материал" unit="">Каучук</param>
   </offer>
   <offer id="3313281808" available="false">
     <url>https://proekt24.com/p3313281808-myach-massazhnyj-easyfit.html</url>
@@ -153399,6 +153433,11 @@
     <vendorCode>EF-2076-OR</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
+    <param name="Состояние">Новое</param>
+    <param name="Диаметр" unit="">6.5</param>
+    <param name="Цвет" unit="">Оранжевый</param>
+    <param name="Материал" unit="">Каучук</param>
+    <param name="Тип" unit="">Массажный</param>
   </offer>
 
 
