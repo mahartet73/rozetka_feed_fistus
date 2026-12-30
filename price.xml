@@ -1,5 +1,5 @@
 <?xml version='1.0' encoding='utf-8'?>
-<yml_catalog date="2026-12-30 09:00">
+<yml_catalog date="2026-12-30 17:00">
   <shop>
     <name>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</name>
     <company>ПРОЕКТ24 ОПТОВО РОЗНИЧНАЯ КОМПАНИЯ</company>
@@ -72,6 +72,7 @@
       <category id="109333648" parentId="2366740">Каучуковая изоляция толщина 25 мм</category>
       <category id="98480425" parentId="2366740">Каучуковая изоляция толщина 6 мм</category>
       <category id="98480426" parentId="2366740">Каучуковая изоляция толщина 9 мм</category>
+      <category id="160129158" parentId="938662">ЭВА автокаремат</category>
       <category id="97783027">Кровельные герметики и мастики</category>
       <category id="13883140">Вспененный этиленвинилацетат (материал EVA)</category>
       <category id="155337579">Товары для реабилитации</category>
@@ -2133,7 +2134,7 @@
     <vendorCode>233453</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>497</quantity_in_stock>
+    <quantity_in_stock>521</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал" unit="">Резинка</param>
     <param name="Ширина, мм" unit="">30</param>
@@ -2178,7 +2179,7 @@
     <vendorCode>1005-01</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>23</quantity_in_stock>
     <param name="Вес" unit="кг">13</param>
     <param name="Высота" unit="см">95</param>
     <param name="Возрастная группа">Детская</param>
@@ -3271,13 +3272,13 @@
     <vendorCode>КБ18006005К</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <param name="Длина" unit="см">180</param>
     <param name="Цвет">Красный</param>
-    <param name="Материал">Пенополиэтилен</param>
-    <param name="Тип">Коврик/мат</param>
-    <param name="Толщина" unit="мм">5</param>
     <param name="Ширина" unit="см">60</param>
+    <param name="Толщина" unit="">5.0</param>
+    <param name="Материал" unit="">Пенополиэтилен</param>
+    <param name="Тип" unit="">Коврик/мат</param>
   </offer>
   <offer id="102188300" available="false">
     <url>https://proekt24.com/p102188300-kovrik-turisticheskij-optima.html</url>
@@ -3992,7 +3993,7 @@
     <vendorCode>500063</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>922</quantity_in_stock>
+    <quantity_in_stock>862</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Форма поставки материала">Рулон</param>
     <param name="Ширина" unit="мм">1000</param>
@@ -5214,7 +5215,7 @@
     <vendorCode>ВП35/6</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1004</quantity_in_stock>
+    <quantity_in_stock>924</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г4 (сильногорючий)</param>
     <param name="Длина" unit="м">2</param>
@@ -8668,7 +8669,7 @@
     <vendorCode>Б21/30Ф</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>27</quantity_in_stock>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Длина" unit="м">1</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -15982,7 +15983,7 @@
     <vendorCode>63323</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>26</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Синий</param>
     <param name="Максимальная рабочая температура" unit="град.">70</param>
@@ -17012,7 +17013,7 @@
     <vendorCode>63327</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>109</quantity_in_stock>
+    <quantity_in_stock>106</quantity_in_stock>
     <param name="Длина" unit="м">12</param>
     <param name="Цвет">Черный</param>
     <param name="Максимальная рабочая температура" unit="град.">70</param>
@@ -17173,7 +17174,7 @@
     <vendorCode>20102</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>169</quantity_in_stock>
+    <quantity_in_stock>170</quantity_in_stock>
     <param name="Армированный скотч">Да</param>
     <param name="Длина" unit="м">40</param>
     <param name="Максимальная рабочая температура" unit="град.">110</param>
@@ -22350,7 +22351,7 @@
     <vendorCode>889027</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>475</quantity_in_stock>
+    <quantity_in_stock>483</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Белый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -35629,7 +35630,7 @@
     <vendorCode>EF-AWTS-300</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <param name="Вес" unit="кг">3</param>
     <param name="Цвет">Серый</param>
     <param name="Количество утяжелителей">2</param>
@@ -35673,7 +35674,7 @@
     <vendorCode>EF-AWTS-500</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>25</quantity_in_stock>
     <param name="Вес" unit="кг">5</param>
     <param name="Цвет">Серый</param>
     <param name="Количество утяжелителей">2</param>
@@ -37697,7 +37698,7 @@
     <vendorCode>62763</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>70</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
     <param name="Назначение материала">Для балконов|Для кровли|Для стен|Для фасадов</param>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Форма поставляемого материала">Рулон</param>
@@ -38283,7 +38284,7 @@
     <vendorCode>62765</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>23</quantity_in_stock>
+    <quantity_in_stock>21</quantity_in_stock>
     <param name="Назначение материала">Для балконов|Для кровли|Для стен|Для фасадов</param>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Форма поставляемого материала">Рулон</param>
@@ -39806,7 +39807,7 @@
     <vendorCode>EF-1633-3</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>6</quantity_in_stock>
+    <quantity_in_stock>5</quantity_in_stock>
     <param name="Вес" unit="кг">1.5</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Черный</param>
@@ -40664,7 +40665,7 @@
     <vendorCode>22/9П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>586</quantity_in_stock>
+    <quantity_in_stock>564</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -40874,7 +40875,7 @@
     <vendorCode>28/9П</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>270</quantity_in_stock>
+    <quantity_in_stock>248</quantity_in_stock>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Длина" unit="м">2</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -41712,7 +41713,7 @@
     <vendorCode>62716</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>159</quantity_in_stock>
+    <quantity_in_stock>158</quantity_in_stock>
     <param name="Назначение материала">Для балконов|Для кровли|Для стен|Для фасадов</param>
     <param name="Тип использования">Для наружных работ</param>
     <param name="Форма поставляемого материала">Рулон</param>
@@ -42432,7 +42433,7 @@
     <vendorCode>83950</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>303</quantity_in_stock>
+    <quantity_in_stock>294</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
     <param name="Длина" unit="мм">1200</param>
@@ -42557,7 +42558,7 @@
     <vendorCode>1002-05</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>36</quantity_in_stock>
+    <quantity_in_stock>35</quantity_in_stock>
     <param name="Вес" unit="кг">40</param>
     <param name="Высота" unit="см">170</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -42917,7 +42918,7 @@
     <vendorCode>2027-02Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <param name="Вид шлема">Бокс</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Черный</param>
@@ -43222,7 +43223,7 @@
     <vendorCode>112563</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>111</quantity_in_stock>
+    <quantity_in_stock>113</quantity_in_stock>
     <param name="Цвет">Черный</param>
     <param name="Материал">Натуральная кожа</param>
     <param name="Тип">Напульсники атлетические</param>
@@ -47271,7 +47272,7 @@
     <vendorCode>56357</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>63</quantity_in_stock>
+    <quantity_in_stock>61</quantity_in_stock>
     <param name="Максимальная температура эксплуатации" unit="град.">90</param>
     <param name="Материал">Битум</param>
     <param name="Минимальная температура эксплуатации" unit="град.">-50</param>
@@ -48294,7 +48295,7 @@
     <vendorCode>832565</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>99</quantity_in_stock>
+    <quantity_in_stock>102</quantity_in_stock>
     <param name="Высота" unit="мм">10</param>
     <param name="Возраст">От 1 мес</param>
     <param name="Длина" unit="мм">500</param>
@@ -48429,7 +48430,7 @@
     <vendorCode>832568</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>87</quantity_in_stock>
+    <quantity_in_stock>90</quantity_in_stock>
     <param name="Высота" unit="мм">10</param>
     <param name="Длина" unit="мм">500</param>
     <param name="Цвет">Розовый</param>
@@ -48501,7 +48502,7 @@
     <vendorCode>61121</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>222</quantity_in_stock>
+    <quantity_in_stock>221</quantity_in_stock>
     <param name="Длина" unit="м">2.5</param>
     <param name="Цвет">Серый</param>
     <param name="Толщина (мм)">5</param>
@@ -48746,7 +48747,7 @@
     <vendorCode>112569</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>24</quantity_in_stock>
+    <quantity_in_stock>23</quantity_in_stock>
     <param name="Диаметр" unit="см">94</param>
     <param name="Цвет">Фиолетовый</param>
     <param name="Конструкция">Цельная</param>
@@ -50502,7 +50503,7 @@
     <vendorCode>EF-1818-4</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Цвет">Салатовый</param>
     <param name="Материал">EVA пена</param>
     <param name="Состояние">Новое</param>
@@ -52062,7 +52063,7 @@
     <vendorCode>900031</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2877</quantity_in_stock>
+    <quantity_in_stock>2377</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -52130,7 +52131,7 @@
     <vendorCode>900051</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1937</quantity_in_stock>
+    <quantity_in_stock>1437</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -52164,7 +52165,7 @@
     <vendorCode>900081</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1511</quantity_in_stock>
+    <quantity_in_stock>1011</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -52198,7 +52199,7 @@
     <vendorCode>900101</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2350</quantity_in_stock>
+    <quantity_in_stock>2250</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
@@ -53550,7 +53551,7 @@
     <vendorCode>83920</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>220</quantity_in_stock>
+    <quantity_in_stock>218</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
     <param name="Длина" unit="мм">1200</param>
@@ -53584,7 +53585,7 @@
     <vendorCode>83940</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>132</quantity_in_stock>
+    <quantity_in_stock>122</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г3 (нормальногорючий)</param>
     <param name="Длина" unit="мм">1200</param>
@@ -61170,7 +61171,7 @@
     <vendorCode>EF-AWTS-525</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>9</quantity_in_stock>
+    <quantity_in_stock>8</quantity_in_stock>
     <param name="Количество утяжелителей">2</param>
     <param name="Вес" unit="кг">5</param>
     <param name="Особенности">Подходит для ног и рук|Неопреновое покрытие</param>
@@ -65115,7 +65116,7 @@
     <vendorCode>901101150</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>979</quantity_in_stock>
+    <quantity_in_stock>976</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
@@ -65850,9 +65851,9 @@
     <vendorCode>233453У</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1397</quantity_in_stock>
+    <quantity_in_stock>1399</quantity_in_stock>
     <param name="Цвет">Черный</param>
-    <param name="Материал">Резинка</param>
+    <param name="Материал" unit="">Резинка</param>
     <param name="Ширина, мм" unit="">30</param>
   </offer>
   <offer id="1669124133" available="true">
@@ -65895,7 +65896,7 @@
     <vendorCode>180060015СТ1</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>130</quantity_in_stock>
+    <quantity_in_stock>131</quantity_in_stock>
     <param name="Длина" unit="см">180</param>
     <param name="Цвет">Серый</param>
     <param name="Количество слоев">Однослойные</param>
@@ -68190,7 +68191,7 @@
     <vendorCode>Н15006005ФТ1</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>22</quantity_in_stock>
     <param name="Длина" unit="см">150</param>
     <param name="Цвет">Фиолетовый</param>
     <param name="Материал">Пенополиэтилен</param>
@@ -70347,7 +70348,7 @@
     <vendorCode>EF-1812-4</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>30</quantity_in_stock>
+    <quantity_in_stock>31</quantity_in_stock>
     <param name="Длина" unit="см">60</param>
     <param name="Цвет">Красный</param>
     <param name="Конструкция">Ленточная</param>
@@ -72373,7 +72374,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482060134_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
@@ -72385,19 +72386,19 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="1808586953" available="false">
     <url>https://proekt24.com/p1808586953-list-eva-eva.html</url>
     <price>850</price>
     <price_old>1012</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482050232_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296825_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482050231_list-eva-eva.jpg</picture>
@@ -72410,19 +72411,19 @@
     <quantity_in_stock />
     <param name="Цвет">Бежевый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">12</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="1808586954" available="false">
     <url>https://proekt24.com/p1808586954-list-eva-eva.html</url>
     <price>850</price>
     <price_old>1012</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296827_list-eva-eva.jpg</picture>
@@ -72434,19 +72435,19 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">12</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="1808586955" available="false">
     <url>https://proekt24.com/p1808586955-list-eva-eva.html</url>
     <price>850</price>
     <price_old>1012</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482042135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296831_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482042142_list-eva-eva.jpg</picture>
@@ -72470,7 +72471,7 @@
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -72480,20 +72481,20 @@
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
+    <param name="Материал">Резина</param>
     <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1400</param>
     <param name="Совместимость с маркой" unit="">ЗИМ</param>
-    <param name="Материал" unit="">Резина</param>
   </offer>
   <offer id="1808586957" available="false">
     <url>https://proekt24.com/p1808586957-list-eva-eva.html</url>
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296827_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
@@ -72506,11 +72507,11 @@
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
     <param name="Совместимость с маркой">ЗИМ</param>
-    <param name="Высота" unit="">10</param>
-    <param name="Длина" unit="">2500</param>
-    <param name="Тип полимера" unit="">EVA</param>
-    <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1400</param>
+    <param name="Длина" unit="">2500</param>
+    <param name="Высота" unit="">10</param>
+    <param name="Форма поставляемого сырья" unit="">Лист</param>
+    <param name="Тип полимера" unit="">EVA</param>
   </offer>
   <offer id="1810878497" available="true">
     <url>https://proekt24.com/p1810878497-obruch-gimnasticheskij-metallicheskij.html</url>
@@ -72893,7 +72894,7 @@
     <vendorCode>55720</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>638</quantity_in_stock>
+    <quantity_in_stock>626</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Необходимость нагрева">Нет</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
@@ -74283,7 +74284,7 @@
     <vendorCode>888920</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>144</quantity_in_stock>
+    <quantity_in_stock>143</quantity_in_stock>
     <param name="Длина" unit="см">200</param>
     <param name="Цвет">Черный</param>
     <param name="Материал чехла">Искусственная кожа</param>
@@ -74325,7 +74326,7 @@
     <vendorCode>888912</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>68</quantity_in_stock>
+    <quantity_in_stock>70</quantity_in_stock>
     <param name="Длина" unit="см">100</param>
     <param name="Цвет">Синий</param>
     <param name="Материал чехла">Искусственная кожа</param>
@@ -74367,7 +74368,7 @@
     <vendorCode>888922</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>250</quantity_in_stock>
+    <quantity_in_stock>245</quantity_in_stock>
     <param name="Длина" unit="см">200</param>
     <param name="Цвет">Синий</param>
     <param name="Материал чехла">Искусственная кожа</param>
@@ -74731,7 +74732,7 @@
     <vendorCode>889021</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>81</quantity_in_stock>
+    <quantity_in_stock>71</quantity_in_stock>
     <param name="Применение материала">Двери|Потолок автомобиля|Стенки багажника|Пол автомобиля|Пол багажника</param>
     <param name="Совместимость с маркой">Honda|Daewoo|Volkswagen|Renault|Hyundai|Nissan|Chrysler|Dodge|Kia|Volvo|Citroen|Ford|Audi|Mazda|Peugeot|BMW|Fiat|Toyota|Mitsubishi</param>
     <param name="Тип">Шумоизоляция</param>
@@ -75190,7 +75191,7 @@
     <name>Сидушка туристическая 33х40х15 серая</name>
     <vendorCode>654351</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>3</quantity_in_stock>
+    <quantity_in_stock>2</quantity_in_stock>
     <param name="Вес" unit="г">0.1</param>
     <param name="Длина" unit="см">33</param>
     <param name="Цвет">Серый</param>
@@ -75637,7 +75638,7 @@
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -76047,7 +76048,7 @@
     <param name="Минимальная длина" unit="см">64</param>
     <param name="Состояние">Новое</param>
   </offer>
-  <offer id="1880290626" available="false">
+  <offer id="1880290626" available="true">
     <url>https://proekt24.com/p1880290626-palka-dlya-skandinavskoj.html</url>
     <price>366</price>
     <price_old>436</price_old>
@@ -76066,7 +76067,7 @@
     <vendorCode>EF-3924-R</vendorCode>
     <country_of_origin>Китай</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock />
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Возможность регулировки размера">Регулируемая</param>
     <param name="Цвет">Красный</param>
     <param name="Количество секций палки">3</param>
@@ -76274,7 +76275,7 @@
     <vendorCode>1411-6</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <param name="Материал">Cordura</param>
     <param name="Цвет" unit="">Мультикам</param>
     <param name="Система крепления снаряжения" unit="">База для модульной системы (Molle)</param>
@@ -76946,7 +76947,7 @@
     <vendorCode>57091</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>77</quantity_in_stock>
+    <quantity_in_stock>76</quantity_in_stock>
     <param name="Вес" unit="кг">6.6</param>
     <param name="Длина" unit="мм">480</param>
     <param name="Эластичность материала">Да</param>
@@ -77873,7 +77874,7 @@
     <name>Поролон для спортивних матов 2000х1000х100 мм</name>
     <vendorCode>888999</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>40</quantity_in_stock>
+    <quantity_in_stock>34</quantity_in_stock>
     <param name="Толщина" unit="мм">100</param>
     <param name="Плотность, кг\м3" unit="кг\м3">50</param>
   </offer>
@@ -78401,7 +78402,7 @@
     <param name="Ширина подушки" unit="см">59</param>
     <param name="Материал наперника/чехла" unit="">велюр</param>
   </offer>
-  <offer id="1937854879" available="true">
+  <offer id="1937854879" available="false">
     <url>https://proekt24.com/p1937854879-podushka-ortopedicheskaya-klin.html</url>
     <price>3159</price>
     <price_old>3761</price_old>
@@ -78420,7 +78421,7 @@
     <vendorCode>J2540SW</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>15</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Высота подушки" unit="см">15</param>
     <param name="Длина подушки" unit="см">73</param>
     <param name="Застежка наволочки">потайная молния</param>
@@ -78912,7 +78913,7 @@
     <vendorCode>889119</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1250</quantity_in_stock>
+    <quantity_in_stock>750</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Водопоглощение" unit="%">1</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
@@ -79922,7 +79923,7 @@
     <vendorCode>2012-01С</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>7</quantity_in_stock>
     <param name="Цвет">Синий</param>
     <param name="Материал">Натуральная кожа</param>
     <param name="Тип">Лапа</param>
@@ -84338,7 +84339,7 @@
     <vendorCode>1003-03Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>13</quantity_in_stock>
+    <quantity_in_stock>14</quantity_in_stock>
     <param name="Вес" unit="кг">22</param>
     <param name="Высота" unit="см">100</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -84362,7 +84363,7 @@
     <vendorCode>1003-02Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>16</quantity_in_stock>
+    <quantity_in_stock>15</quantity_in_stock>
     <param name="Вес" unit="кг">27</param>
     <param name="Высота" unit="см">120</param>
     <param name="Возрастная группа">Взрослая</param>
@@ -84490,7 +84491,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296827_list-eva-eva.jpg</picture>
@@ -84502,12 +84503,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2008148404" available="false">
     <url>https://proekt24.com/p2008148404-zhgut-uplotnitelnyj-profilnyj.html</url>
@@ -86690,7 +86691,7 @@
     <vendorCode>889328</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>12</quantity_in_stock>
+    <quantity_in_stock>13</quantity_in_stock>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Красный</param>
     <param name="Материал">Искусственная кожа</param>
@@ -88118,7 +88119,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482042135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296831_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482042142_list-eva-eva.jpg</picture>
@@ -88722,7 +88723,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414753_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
@@ -88732,19 +88733,19 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2058081593" available="false">
     <url>https://proekt24.com/p2058081593-list-eva-eva.html</url>
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414049_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
@@ -88754,12 +88755,12 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2061146223" available="false">
     <url>https://proekt24.com/p2061146223-kapa-badboy-proseries.html</url>
@@ -88933,7 +88934,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -88944,12 +88945,12 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1400</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2072683007" available="true">
     <url>https://proekt24.com/p2072683007-izolyatsiya-trub-186.html</url>
@@ -89093,7 +89094,7 @@
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482060134_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
@@ -89105,12 +89106,12 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1400</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2078088301" available="true">
     <url>https://proekt24.com/p2078088301-shlem-maska-lev.html</url>
@@ -89877,7 +89878,7 @@
     <vendorCode>889440</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>109</quantity_in_stock>
+    <quantity_in_stock>108</quantity_in_stock>
     <param name="Длина рулона" unit="м">50</param>
     <param name="Максимальная температура эксплуатации" unit="">200</param>
     <param name="Минимальная температура эксплуатации" unit="">-30</param>
@@ -90128,7 +90129,7 @@
     <vendorCode>ВП22/25</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>182</quantity_in_stock>
+    <quantity_in_stock>180</quantity_in_stock>
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г4 (сильногорючий)</param>
     <param name="Длина" unit="м">2</param>
@@ -92765,11 +92766,11 @@
     <quantity_in_stock>50</quantity_in_stock>
     <param name="Экологичный материал">Да</param>
     <param name="Цвет">Серый</param>
-    <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
+    <param name="Область применения">Для каркасных конструкций|Для пола|Для потолков|Для стен|Для инженерного оборудования</param>
     <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
     <param name="Степень жесткости">Мягкий</param>
-    <param name="Толщина" unit="мм">3</param>
     <param name="Форма поставки материала">Рулон</param>
+    <param name="Толщина" unit="мм">3</param>
     <param name="Ширина" unit="мм">90</param>
     <param name="Плотность" unit="кг/м³">33</param>
     <param name="Длина рулона, п.м." unit="">30</param>
@@ -92965,7 +92966,7 @@
     <vendorCode>042020</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>50</quantity_in_stock>
+    <quantity_in_stock>60</quantity_in_stock>
     <param name="Экологичный материал">Да</param>
     <param name="Цвет">Серый</param>
     <param name="Область применения">Для инженерного оборудования|Для каркасных конструкций|Для пола|Для потолков|Для стен</param>
@@ -93579,7 +93580,7 @@
     <vendorCode>2034-02С</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>1</quantity_in_stock>
     <param name="Вид шлема">Карате</param>
     <param name="Возрастная группа">Взрослая</param>
     <param name="Цвет">Синий</param>
@@ -117152,7 +117153,7 @@
     <vendorCode>889547</vendorCode>
     <country_of_origin>Пакистан</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>2</quantity_in_stock>
+    <quantity_in_stock>3</quantity_in_stock>
     <param name="Высота" unit="см">120</param>
     <param name="Материал">Кирза</param>
     <param name="Тип">Груша</param>
@@ -121145,7 +121146,7 @@
     <vendorCode>32120</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>859</quantity_in_stock>
+    <quantity_in_stock>888</quantity_in_stock>
     <param name="Длина" unit="м">2</param>
     <param name="Цвет" unit="">Белый</param>
     <param name="Самоклеющаяся поверхность" unit="">Нет</param>
@@ -121665,7 +121666,7 @@
     <vendorCode>2011-N3Ч</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>17</quantity_in_stock>
+    <quantity_in_stock>18</quantity_in_stock>
     <param name="Длина" unit="см">24</param>
     <param name="Цвет">Черный</param>
     <param name="Материал">Искусственная кожа</param>
@@ -122875,7 +122876,7 @@
     <param name="Ширина" unit="">1000</param>
     <param name="Плотность" unit="">25</param>
   </offer>
-  <offer id="2588324923" available="true">
+  <offer id="2588324923" available="false">
     <url>https://proekt24.com/p2588324923-himicheski-sshityj-vspenennyj.html</url>
     <price>1658</price>
     <price_old>1974</price_old>
@@ -122891,7 +122892,7 @@
     <vendor>Укрізол</vendor>
     <vendorCode>889597</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>195</quantity_in_stock>
+    <quantity_in_stock />
     <param name="Вид основного сырья">Неорганическое</param>
     <param name="Группа материала по горючести">Г1 (слабогорючий)</param>
     <param name="Экологическая безопасность материала">Безопасен</param>
@@ -125147,7 +125148,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414049_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306837_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306833_list-eva-eva.jpg</picture>
@@ -125204,7 +125205,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296827_list-eva-eva.jpg</picture>
@@ -125216,12 +125217,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2656466289" available="false">
     <url>https://proekt24.com/p2656466289-kauchukovaya-zvukoizolyatsionnaya-lenta.html</url>
@@ -128332,7 +128333,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414753_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306833_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306837_list-eva-eva.jpg</picture>
@@ -129823,7 +129824,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482060134_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
@@ -129835,12 +129836,12 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2862065859" available="false">
     <url>https://proekt24.com/p2862065859-skotch-alyuminievyj-armirovannyj.html</url>
@@ -130620,7 +130621,7 @@
     <vendor>Укрізол</vendor>
     <vendorCode>889735</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>8</quantity_in_stock>
+    <quantity_in_stock>6</quantity_in_stock>
     <param name="Армированный скотч">Да</param>
     <param name="Относительное удлинение на разрыв" unit="%">3</param>
     <param name="Длина" unit="м">50</param>
@@ -131177,7 +131178,7 @@
     <price>976</price>
     <price_old>1162</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414753_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7058709811_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -131900,7 +131901,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -131911,12 +131912,12 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Длина" unit="">1500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Толщина (мм)" unit="">10</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="2949643577" available="true">
     <url>https://proekt24.com/p2949643577-zhgut-uplotnitelnyj-300.html</url>
@@ -132027,7 +132028,7 @@
     <vendorCode>889655У</vendorCode>
     <country_of_origin>Турция</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>29</quantity_in_stock>
+    <quantity_in_stock>28</quantity_in_stock>
     <param name="Назначение материала">Виброизоляция|Улучшение акустики помещений|Снижение ударного шума|Звукоизоляция</param>
     <param name="Область применения">Для стен|Для пола|Для потолков|Для каркасных конструкций|Для инженерного оборудования</param>
     <param name="Форма поставки материала">Рулон</param>
@@ -133242,7 +133243,7 @@
     <price>1186</price>
     <price_old>1412</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482060134_list-eva-eva.jpg</picture>
@@ -133266,7 +133267,7 @@
     <price>1050</price>
     <price_old>1250</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414049_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
@@ -133276,19 +133277,19 @@
     <quantity_in_stock />
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1000</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054617340" available="false">
     <url>https://proekt24.com/p3054617340-list-eva-eva.html</url>
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -133299,19 +133300,19 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1450</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054617341" available="true">
     <url>https://proekt24.com/p3054617341-list-eva-eva.html</url>
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414753_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306837_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306856_list-eva-eva.jpg</picture>
@@ -133321,22 +133322,22 @@
     <name>Лист ЭВА (EVA) черный 2500×1450х10 мм (автоковер, сота)</name>
     <vendorCode>889776</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>18</quantity_in_stock>
-    <param name="Цвет">Черный</param>
+    <quantity_in_stock>17</quantity_in_stock>
     <param name="Материал">Резина</param>
-    <param name="Высота" unit="">10</param>
-    <param name="Длина" unit="">2500</param>
-    <param name="Тип полимера" unit="">EVA</param>
-    <param name="Форма поставляемого сырья" unit="">Лист</param>
-    <param name="Ширина" unit="">1450</param>
+    <param name="Цвет">Черный</param>
+    <param name="Длина" unit="мм">2500</param>
+    <param name="Ширина" unit="мм">1450</param>
+    <param name="Высота" unit="мм">10</param>
     <param name="Совместимость с маркой" unit="">ЗИМ</param>
+    <param name="Форма поставляемого сырья" unit="">Лист</param>
+    <param name="Тип полимера" unit="">EVA</param>
   </offer>
   <offer id="3054617342" available="false">
     <url>https://proekt24.com/p3054617342-list-eva-eva.html</url>
     <price>1186</price>
     <price_old>1412</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414753_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
     <delivery>true</delivery>
@@ -133346,19 +133347,19 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1250</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054617343" available="true">
     <url>https://proekt24.com/p3054617343-list-eva-eva.html</url>
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/5276414049_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306833_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7024306856_list-eva-eva.jpg</picture>
@@ -133371,19 +133372,19 @@
     <quantity_in_stock>18</quantity_in_stock>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1450</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054617344" available="true">
     <url>https://proekt24.com/p3054617344-list-eva-eva.html</url>
     <price>2313</price>
     <price_old>2754</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482060135_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296821_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482060134_list-eva-eva.jpg</picture>
@@ -133395,19 +133396,19 @@
     <quantity_in_stock>20</quantity_in_stock>
     <param name="Цвет">Серый</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2500</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1450</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054617345" available="false">
     <url>https://proekt24.com/p3054617345-list-eva-eva.html</url>
     <price>1186</price>
     <price_old>1412</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4395296827_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
@@ -133419,12 +133420,12 @@
     <quantity_in_stock />
     <param name="Цвет">Черный</param>
     <param name="Материал">Резина</param>
-    <param name="Совместимость с маркой">ЗИМ</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">1450</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1250</param>
+    <param name="Совместимость с маркой" unit="">ЗИМ</param>
   </offer>
   <offer id="3054891791" available="false">
     <url>https://proekt24.com/p3054891791-akkumulyatornaya-batareya-nkon.html</url>
@@ -151089,7 +151090,7 @@
     <vendorCode>889843</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>1103</quantity_in_stock>
+    <quantity_in_stock>1003</quantity_in_stock>
     <param name="Длина листа" unit="см">50</param>
     <param name="Применение материала">Двери|Дверные панели|Капот|Колесные арки|Крыша|Крышка багажника|Пол автомобиля|Пол багажника|Потолок автомобиля|Стенки багажника</param>
     <param name="Необходимость нагрева">Нет</param>
@@ -151136,7 +151137,7 @@
     <price>2535</price>
     <price_old>3018</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/4482056963_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/4482056964_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -151146,13 +151147,13 @@
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>4</quantity_in_stock>
     <param name="Цвет">Черный</param>
+    <param name="Материал">Резина</param>
     <param name="Высота" unit="">10</param>
     <param name="Длина" unit="">2600</param>
     <param name="Тип полимера" unit="">EVA</param>
     <param name="Форма поставляемого сырья" unit="">Лист</param>
     <param name="Ширина" unit="">1500</param>
     <param name="Совместимость с маркой" unit="">ЗИМ</param>
-    <param name="Материал" unit="">Резина</param>
   </offer>
   <offer id="3196132075" available="false">
     <url>https://proekt24.com/p3196132075-shlem-lev-sport.html</url>
@@ -153034,7 +153035,7 @@
     <vendorCode>889903</vendorCode>
     <country_of_origin>Украина</country_of_origin>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>300</quantity_in_stock>
+    <quantity_in_stock>290</quantity_in_stock>
     <param name="Длина листа" unit="см">60</param>
     <param name="Применение материала">Двери|Дверные панели|Капот|Колесные арки|Крыша|Крышка багажника|Пол автомобиля|Пол багажника|Потолок автомобиля|Стенки багажника</param>
     <param name="Необходимость нагрева">Нет</param>
@@ -153279,7 +153280,7 @@
     <price>2498</price>
     <price_old>2974</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/7991093928_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7991093925_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7991093926_list-eva-eva.jpg</picture>
@@ -153307,7 +153308,7 @@
     <price>1251</price>
     <price_old>1489</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/7989776579_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7989776582_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7989776586_list-eva-eva.jpg</picture>
@@ -153334,7 +153335,7 @@
     <price>1251</price>
     <price_old>1489</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/7989770603_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7989770572_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7989770577_list-eva-eva.jpg</picture>
@@ -153357,7 +153358,7 @@
     <price>1251</price>
     <price_old>1489</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/7990434444_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7990434447_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7990434457_list-eva-eva.jpg</picture>
@@ -153367,7 +153368,7 @@
     <name>Лист ЭВА (EVA) бежевый 1450х1250х10 мм (автоковер, ромб)</name>
     <vendorCode>889911</vendorCode>
     <sales_notes>предоплата</sales_notes>
-    <quantity_in_stock>5</quantity_in_stock>
+    <quantity_in_stock>4</quantity_in_stock>
     <param name="Цвет">Бежевый</param>
     <param name="Материал">Резина</param>
     <param name="Совместимость с маркой">ЗИМ</param>
@@ -153489,7 +153490,7 @@
     <price>2498</price>
     <price_old>2974</price_old>
     <currencyId>UAH</currencyId>
-    <categoryId>113645999</categoryId>
+    <categoryId>160129158</categoryId>
     <picture>https://images.prom.ua/7991083847_list-eva-eva.jpg</picture>
     <picture>https://images.prom.ua/7991083850_list-eva-eva.jpg</picture>
     <pickup>true</pickup>
@@ -153901,6 +153902,35 @@
     <vendorCode>00003308</vendorCode>
     <sales_notes>предоплата</sales_notes>
     <quantity_in_stock>32</quantity_in_stock>
+  </offer>
+  <offer id="3339099609" available="false">
+    <url>https://proekt24.com/p3339099609-zvukoizolyatsionnaya-samokleyuschayasya-lenta.html</url>
+    <price>572</price>
+    <price_old>681</price_old>
+    <currencyId>UAH</currencyId>
+    <categoryId>129348803</categoryId>
+    <picture>https://images.prom.ua/5619332213_zvukoizolyatsionnaya-samokleyuschayasya-lenta.jpg</picture>
+    <picture>https://images.prom.ua/5619332215_zvukoizolyatsionnaya-samokleyuschayasya-lenta.jpg</picture>
+    <picture>https://images.prom.ua/5621786507_zvukoizolyatsionnaya-samokleyuschayasya-lenta.jpg</picture>
+    <picture>https://images.prom.ua/5621790239_zvukoizolyatsionnaya-samokleyuschayasya-lenta.jpg</picture>
+    <picture>https://images.prom.ua/5621791688_zvukoizolyatsionnaya-samokleyuschayasya-lenta.jpg</picture>
+    <pickup>true</pickup>
+    <delivery>true</delivery>
+    <name>Звукоизоляционная самоклеющаяся лента XPE 3х95 мм, длина 30 м</name>
+    <vendorCode>039530</vendorCode>
+    <country_of_origin>Украина</country_of_origin>
+    <sales_notes>предоплата</sales_notes>
+    <quantity_in_stock />
+    <param name="Экологичный материал">Да</param>
+    <param name="Цвет">Серый</param>
+    <param name="Область применения">Для каркасных конструкций|Для пола|Для потолков|Для стен|Для инженерного оборудования</param>
+    <param name="Назначение материала">Виброизоляция|Звукоизоляция|Снижение ударного шума|Улучшение акустики помещений</param>
+    <param name="Степень жесткости">Мягкий</param>
+    <param name="Форма поставки материала">Рулон</param>
+    <param name="Толщина" unit="мм">3</param>
+    <param name="Ширина" unit="мм">95</param>
+    <param name="Плотность" unit="кг/м³">33</param>
+    <param name="Длина рулона, п.м." unit="">30</param>
   </offer>
 
 
